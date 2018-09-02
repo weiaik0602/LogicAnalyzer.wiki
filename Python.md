@@ -1,1 +1,1 @@
-bla bla bla
+For this python part, I'm refer to [here](https://matplotlib.org/examples/animation/simple_anim.html) and then develop my program from there.

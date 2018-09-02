@@ -1,6 +1,7 @@
 For this project, I've created some kind of protocol to ease the communication between the python and the STM32 board.
 # AP
 |Type|APTime|Data(s)|
+
 This is the message type of STM32 will send to python for the AP
 ## Type
 The type is a code that defined by me for the verification purpose

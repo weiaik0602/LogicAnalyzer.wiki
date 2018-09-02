@@ -1,5 +1,5 @@
 For this project, I've created some kind of protocol to ease the communication between the python and the STM32 board.
-# AP
+# Analog Probe
 |Type|APTime|Data(s)|
 
 This is the message type of STM32 will send to python for the AP
@@ -14,7 +14,7 @@ Data(s) are all the AP data that the STM32 updated.
 Example: AP 0,3,6 are chosen, the data will contain all the data inside AP 0,3,6
 |Type|APTime|Data AP6|Data AP3|Data AP0|
 
-# DP
+# Digital Probe
 |Type|DPTime|Data|
 
 This is the message type of STM32 will send to python for the DP
